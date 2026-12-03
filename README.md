@@ -26,6 +26,9 @@ Analyzed **91,000+ supply chain records** across multiple SKUs, warehouses, supp
 
 ---
 
+<img width="702" height="500" alt="image" src="https://github.com/user-attachments/assets/71205830-4cdf-46ae-b017-39cde372ac81" />
+
+
 ## 💡 Actionable Recommendations
 * **Recalibrate Reorder Points:** Gradually reduce inflated safety-stock buffers on over-buffered SKUs (such as **SKU_7** and **SKU_27**) closer to actual lead-time demand to free up working capital and warehouse capacity without risking stockouts.
 * **Prioritize Stock Allocation for High-Leak SKUs:** Increase replenishment frequency for **SKU_38**, **SKU_40**, and **SKU_31** in high-demand regions to capture missed revenue opportunities.
