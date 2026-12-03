@@ -37,7 +37,8 @@ The **Supply Chain & Inventory Operational Audit** dashboard summarizes findings
 
 ---
 
-![Uploading image.png…]()
+<img width="702" height="500" alt="image" src="https://github.com/user-attachments/assets/ecc29596-dc84-4eb9-bc8d-9bdff607daa6" />
+
 
 
 ## 💡 Actionable Recommendations
